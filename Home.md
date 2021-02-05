@@ -14,12 +14,12 @@ In this getting started guide we assume that you are familiar with standard pyth
 
 Click on each step to go the full page on each with more detailed instructions.
 
-1. Fork
-2. Branch
-3. Commit
-4. Pull Request
-5. Code Review
-6. Merge
+1. [Fork](https://github.com/TIA-Lab/tiatoolbox/wiki/Workflow#1-fork)
+2. [Branch](https://github.com/TIA-Lab/tiatoolbox/wiki/Workflow#2-branch)
+3. [Commit](https://github.com/TIA-Lab/tiatoolbox/wiki/Workflow#3-commit-work-on-your-contribution)
+4. [Pull Request](https://github.com/TIA-Lab/tiatoolbox/wiki/Workflow#4-pull-request)
+5. [Code Review](https://github.com/TIA-Lab/tiatoolbox/wiki/Workflow#5-code-review)
+6. [Merge](https://github.com/TIA-Lab/tiatoolbox/wiki/Workflow#6-merging-for-maintainers)
 
 
 
