@@ -47,8 +47,9 @@ If you already have a cloned fork and want to update it to be in line with upstr
 git fetch upstream 
 ```
 
-See [GitHub Guides Forking](https://guides.github.com/activities/forking/) for more on forking. 
-
+#### See Also
+- [GitHub Guides Forking](https://guides.github.com/activities/forking/) for more on forking. 
+- [GitHub Docs: Cloning and forking repositories from GitHub Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/cloning-and-forking-repositories-from-github-desktop) for instructions on forking from the GitHub desktop application.
 
 ## 2 Branch
 
@@ -121,7 +122,9 @@ To create a pull request that is ready for review, click Create Pull Request. T
 
 > Insert image here
 
-See GitHub Help on Pull Requests and creating a pull request from a fork for more.
+#### See Also
+- [GitHub Docs: Pull Requests](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
+- [GitHub Docs: Creating a pull request from a fork](https://docs.github.com/en/github-ae@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) for more on forking.
 
 ## 5 Code Review
 
@@ -137,6 +140,6 @@ There are several ways to merge. Some common ways are: merge and no fast-forward
 
 We chose squash and merge because most of the time a single commit for a new feature will be sufficient and keep the history of the project clean.
 
-For contributing large features you could consider using a rebase interactive command on the feature branch† to tidy up before doing a regular merge and commit / merge no fast-forward. See Tidying Commit History before merge for more. This is similar to a squash and merge but allows for the merged feature to be broken up into a small number of commits instead of squashing into one.
+For contributing large features you could consider using a rebase interactive command on the feature branch† to tidy up before doing a regular merge and commit / merge no fast-forward. See [Tidying Commit History]() before merge for more. This is similar to a squash and merge but allows for the merged feature to be broken up into a small number of commits instead of squashing into one.
 
 † Note that rebase interactive is onto the same branch and so is simply being used here for squashing commits together and editing commit messages conveniently rather than actually changing the base of the branch at all. Mixing rebasing and merging is to be avoided for reasons.
