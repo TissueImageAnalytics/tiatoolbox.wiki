@@ -14,24 +14,23 @@ See [GitHub flow](https://guides.github.com/introduction/flow/) for more about t
 
 ## 1 Fork 
 
+GitHub users who are not a member of the TIA organisation do not have permission to add a branch to the repository. Therefore, you must create a fork first to make a copy which you have permission to add branches to. To do this, go to the [GitHub page for the toolbox repository](https://github.com/TIA-Lab/tiatoolbox/) and click the 'Fork' button.
 
-Go to the GitHub page for the repo and Click Fork. 
-
-Clone the fork to your local computer: 
+After you have forked, clone the fork to your local computer by clicking the green 'Code' button and copying the URL in the git clone command: 
 
 ```bash 
-git clone <url-to-fork> 
+git clone <url-to-your-fork> 
 ``` 
 
-`cd` into the cloned repo and add the upstream repository:
+`cd` into the cloned repo and add the upstream repository (this will let you push changes back to GitHub):
 
 ```bash 
 cd tiatoolbox 
-git remote add upstream <url-to-fork> 
+git remote add upstream <url-to-your-fork> 
 ``` 
 
 
-Now you can see two remotes: 
+Now you should see two remotes: 
 
 - upstream, which refers to the tiatoolbox repository 
 - origin, which refers to your personal fork 
@@ -42,22 +41,24 @@ $ git remote -v
 <output here> 
 ```
 
-Alternatively, if you already have a cloned fork and want to update it to be in line with upstream use `git fetch`:
+If you already have a cloned fork and want to update it to be in line with upstream before working on a new feature use `git fetch`:
 
-```bash 
+```bash
 git fetch upstream 
 ```
 
 See [GitHub Guides Forking](https://guides.github.com/activities/forking/) for more on forking. 
 
-Note that if you have write access to the repository then you can create a branch directly on the repo without forking first. Most of the steps will be the same or very similar if branching directly on the repo, but your branch will be shared with everyone who has access to the repository.
 
 ## 2 Branch
 
+Now you need to make a new branch to work on your feature. This should be a branch off of the develop branch in most cases. See [Branching and Branch Naming]() for more information on branching.
 
-Now you need to make a new branch to develop on. This should be a branch off of develop in most cases. See Branching  and Branch Naming  (Web view) for more information on branching.
+There are two common ways to do this:
+1. Via the GitHub web UI.
+2. Locally via the command line.
 
-Option 1: Via GitHub Web UI
+### Via GitHub Web UI
 
 See the [GitHub Help pages](https://help.github.com/en/desktop/contributing-to-projects/creating-a-branch-for-your-work) for more detail.
 
@@ -67,7 +68,7 @@ See the [GitHub Help pages](https://help.github.com/en/desktop/contributing-to-p
 4. Select the branch to base this new branch on, usually this will be 'develop'.
 5. Click Create Branch.
 
-Option 2: Via Command Line
+### Via Command Line
 
 1. Checkout with the -b option.
 
@@ -94,8 +95,7 @@ A few things to remember while developing your feature:
 1. Follow the commit message format, see Commit Messages.
 2. Use Black to format your code, see Code Formatting.
 3. Use clear variable names i.e. avoid 'x', 'r', 'acc', or similar.
-
-Tidy up commit history before opening a pull request.
+4. Tidy up commit history before opening a pull request.
 
 ## 4 Pull Request
 
