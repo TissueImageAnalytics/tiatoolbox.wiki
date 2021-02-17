@@ -1,16 +1,9 @@
-We use [*Black*](https://github.com/psf/black). Please cede formatting control to [*Black*](https://github.com/psf/black).
+**We use [*Black*](https://github.com/psf/black). Please cede formatting control to [*Black*](https://github.com/psf/black).**
 
- 
-
- 
 
 # Command Line Usage
 
- 
-
 To format a single file:
-
- 
 
 ```bash
 
@@ -18,11 +11,7 @@ black file.py
 
 ```
 
- 
-
 To format all .py files in the current directory:
-
- 
 
 ```bash
 
@@ -30,23 +19,11 @@ black ./
 
 ```
 
- 
-
- 
-
 # Editor Plugins
-
- 
 
 <https://black.readthedocs.io/en/stable/editor_integration.html>
 
- 
-
- 
-
 # File Structure
-
- 
 
 -   Docstring at the top
 
