@@ -30,7 +30,7 @@ Master is the default branch created by git. This branch contains a tagged commi
 The develop branch is considered to be the main branch where HEAD points to the current working state of the repo. This is also called the \"integration branch\".
 When the develop branch is ready to be released as a new version, it is merged into master and tagged. A tag on a commit triggers the Travis continuous integration system to automatically build and release the package on PyPi as well as it\'s documentation on ReadTheDocs.
 
-![develop
+>![develop
 Work in
 progress on
 \"next release\"
@@ -50,7 +50,7 @@ release ](Branching\media\image1.png){width="3.3229166666666665in" height="5.0in
 ## Supporting Branches
 Some supporting branches may also be used to allow parallel development. These are typically: hotfixes, feature branches, release preparation. These branches are removed when no longer needed.
 
-![feature
+>![feature
 branches
 develop ](Branching\media\image2.png){width="1.8645833333333333in" height="5.0in"}
 ## Feature Branches
@@ -90,7 +90,7 @@ From Vincent\'s post:
 
  
 
-![feature
+>![feature
 develop
 branches
 feature
