@@ -9,6 +9,12 @@ Available in many languages.
 
 A game to teach you how to manage git branches and commits: https://learngitbranching.js.org/. Available in many languages.
 
+## MIT: The Missing Semester (Version Control)
+
+The version control chapter of the MIT online 'missing semester' module in computer science covering tidbits such as using command line tools and version control systems.
+
+https://missing.csail.mit.edu/2020/version-control/
+
 ## The Git Pro Book
 
 A free book written by Scott Chacon and Ben Straub : https://git-scm.com/book/en/v2. Available in many languages.
