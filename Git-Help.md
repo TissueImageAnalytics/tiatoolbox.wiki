@@ -1,5 +1,3 @@
-# Git Help
-
 Here is a collection of useful resource if you get stuck and need some help.
 
 ## Oh S**t Git (AKA Dangit Git)
