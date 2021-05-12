@@ -8,3 +8,7 @@ Available in many languages.
 ## Learn Git Branching
 
 A game to teach you how to manage git branches and commits: https://learngitbranching.js.org/. Available in many languages.
+
+## The Git Pro Book
+
+A free book written by Scott Chacon and Ben Straub : https://git-scm.com/book/en/v2. English only.
