@@ -2,7 +2,7 @@
 
 # Version
 
-Please ensure that you are using the version of black in the requirements files.
+Please ensure that you are using the version of black in the requirements files. Check your version with `black --version`.
 
 # Command Line Usage
 
