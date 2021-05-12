@@ -1,4 +1,4 @@
-Here is a collection of useful resource if you get stuck and need some help.
+Here is a collection of useful resources for if you get stuck with git and need some help.
 
 ## Oh S**t Git (AKA Dangit Git)
 
