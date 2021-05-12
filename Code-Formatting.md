@@ -1,5 +1,8 @@
 **We use [*Black*](https://github.com/psf/black). Please cede formatting control to [*Black*](https://github.com/psf/black).**
 
+# Version
+
+Please ensure that you are using the version of black in the requirements files.
 
 # Command Line Usage
 
