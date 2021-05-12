@@ -128,4 +128,5 @@ You can manually trigger the checks without committing your changes after you ha
 ``` 
 pre-commit run
 ```
- 
+
+Note that you can skip the checks for a particular commit if you really need to (e.g. if you want to commit just part of a file and another part is causing the check to fail). See https://pre-commit.com/#temporarily-disabling-hooks for more.
