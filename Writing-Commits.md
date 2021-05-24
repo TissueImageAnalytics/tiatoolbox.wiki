@@ -49,35 +49,20 @@ We are using a similar [style to NumPy](https://numpy.org/devdocs/dev/developmen
 ## Categories
 ```
 API: An (incompatible) API change
-
 BENCH: Changes to the benchmark suite
-
 BLD: Change related to building tiatoolbox
-
 BUG: Bug fix
-
 DEP: Deprecate something, or remove a deprecated object
-
 DEV: Development tool or utility
-
 DOC: Documentation
-
 NEW: New feature being introduced
-
 ENH: Enhancement to an existing feature
-
 MAINT: Maintenance commit (refactoring, typos, etc.)
-
 REV: Revert an earlier commit
-
 STY: Style fix (whitespace, PEP8, black)
-
 TST: Addition or modification of tests
-
 REL: Related to releasing tiatoolbox
-
 EG: Adding examples e.g. notebooks
-
 WIP: Work in progress
 ```
  
