@@ -77,6 +77,8 @@ TST: Addition or modification of tests
 REL: Related to releasing tiatoolbox
 
 EG: Adding examples e.g. notebooks
+
+WIP: Work in progress
 ```
  
 
