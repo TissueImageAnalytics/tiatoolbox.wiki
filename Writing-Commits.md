@@ -117,3 +117,11 @@ pre-commit run
 ```
 
 Note that you can skip the checks for a particular commit if you really need to (e.g. if you want to commit just part of a file and another part is causing the check to fail). See https://pre-commit.com/#temporarily-disabling-hooks for more.
+
+## Ignoring Pre-Commit Errors
+
+If you want to make a commit and ignore any pre-commit errors, you can use the `--no-verify` option:
+
+```bash
+$ git commit --no-verify
+```
