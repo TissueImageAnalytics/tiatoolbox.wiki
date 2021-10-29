@@ -104,16 +104,16 @@ The [pre-commit](https://pre-commit.com/) package is in the requirements dev fil
 
 Simply run
 
-```
-pre-commit install
+```bash
+$ pre-commit install
 ```
  
 once within the repo after cloning to enable pre-commit hooks. This will format and check your code for you before you commit using black and flake8.
 
 You can manually trigger the checks without committing your changes after you have staged files (git add) by running
 
-``` 
-pre-commit run
+```bash 
+$ pre-commit run
 ```
 
 ## Ignoring Pre-Commit Errors
