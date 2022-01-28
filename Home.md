@@ -7,7 +7,7 @@ Nice welcome message here.
 In this getting started guide we assume that you are familiar with standard python development tools but that you might be new to working on a project on GitHub. If you are not familiar with the following tools please check out the documentation on their website to gain a basic understanding:
 - [git](https://git-scm.com/)
 - [pip](https://pip.pypa.io/en/stable/)
-- [Anaconda](https://docs.anaconda.com/anaconda/install/index.html) / [Miniconda](https://docs.conda.io/en/latest/miniconda.html) / [MiniForge](https://github.com/conda-forge/miniforge)
+- [Anaconda](https://docs.anaconda.com/anaconda/) / [Miniconda](https://docs.conda.io/en/latest/miniconda.html) / [MiniForge](https://github.com/conda-forge/miniforge)
 
 
 ## Basic Workflow
