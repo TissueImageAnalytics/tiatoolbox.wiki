@@ -31,51 +31,51 @@ The develop branch is considered to be the main branch where HEAD points to the 
 When the develop branch is ready to be released as a new version, it is merged into master and tagged. A tag on a commit triggers the Travis continuous integration system to automatically build and release the package on PyPi as well as it\'s documentation on ReadTheDocs.
 
 ```
-            develop        main
+             develop        main
 
-               │             │
+                │             │
                                    ╭╌╌╌╌╌╌╌╌╌╌╮
-               │           ╭─┴─╮   ╎ Initial  ╎
-             ╭───╮    ┌────│   │◀──╎production╎
-             │   │◀───┘    ╰─┬─╯   ╎ version  ╎
-             ╰───╯           │     ╰╌╌╌╌╌╌╌╌╌╌╯
-               │             │
-               ▼             │
-             ╭─┴─╮           │
-             │   │           │
-             ╰─┬─╯           │
-               │             │
-               ▼             │
-             ╭───╮           ▼
-             │   │────┐    ╭─┴─╮
-             ╰───╯    └───▶│   │
-               │           ╰─┬─╯
-               ▼             │
-             ╭─┴─╮           │
-             │   │           │
-             ╰─┬─╯           │
-               │             │
-               ▼             │
-             ╭───╮           ▼     ╭╌╌╌╌╌╌╌╌╌╌╮
-             │   │────┐    ╭─┴─╮   ╎   Next   ╎
-             ╰───╯    └───▶│   │◀──╎production╎
-               │           ╰─┬─╯   ╎ release  ╎
-               ▼             │     ╰╌╌╌╌╌╌╌╌╌╌╯
-             ╭─┴─╮           │
-             │   │           │
-             ╰─┬─╯           │
-               │             │
-               ▼             │
-             ╭───╮           ▼     ╭╌╌╌╌╌╌╌╌╌╌╮
-             │   │────┐    ╭─┴─╮   ╎   Next   ╎
-             ╰───╯    └───▶│   │◀──╎production╎
-╭╌╌╌╌╌╌╌╌╌╌╮   │           ╰─┬─╯   ╎ release  ╎
-╎ Work in  ╎   ▼                   ╰╌╌╌╌╌╌╌╌╌╌╯
-╎ progress ╎ ╭─┴─╮           │
-╎ on "next ╎ │   │
-╎ release" ╎ ╰─┬─╯           │
+                │           ╭─┴─╮  ╎ Initial  ╎
+              ╭───╮    ┌────│   │◀─╎production╎
+              │   │◀───┘    ╰─┬─╯  ╎ version  ╎
+              ╰───╯           │    ╰╌╌╌╌╌╌╌╌╌╌╯
+                │             │
+                ▼             │
+              ╭─┴─╮           │
+              │   │           │
+              ╰─┬─╯           │
+                │             │
+                ▼             │
+              ╭───╮           ▼
+              │   │────┐    ╭─┴─╮
+              ╰───╯    └───▶│   │
+                │           ╰─┬─╯
+                ▼             │
+              ╭─┴─╮           │
+              │   │           │
+              ╰─┬─╯           │
+                │             │
+                ▼             │
+              ╭───╮           ▼    ╭╌╌╌╌╌╌╌╌╌╌╮
+              │   │────┐    ╭─┴─╮  ╎   Next   ╎
+              ╰───╯    └───▶│   │◀─╎production╎
+                │           ╰─┬─╯  ╎ release  ╎
+                ▼             │    ╰╌╌╌╌╌╌╌╌╌╌╯
+              ╭─┴─╮           │
+              │   │           │
+              ╰─┬─╯           │
+                │             │
+                ▼             │
+              ╭───╮           ▼    ╭╌╌╌╌╌╌╌╌╌╌╮
+              │   │────┐    ╭─┴─╮  ╎   Next   ╎
+              ╰───╯    └───▶│   │◀─╎production╎
+╭╌╌╌╌╌╌╌╌╌╌╮    │           ╰─┬─╯  ╎ release  ╎
+╎ Work in  ╎    ▼                  ╰╌╌╌╌╌╌╌╌╌╌╯
+╎ progress ╎  ╭─┴─╮           │
+╎ on "next ╎─▶│   │
+╎ release" ╎  ╰─┬─╯           │
 ╰╌╌╌╌╌╌╌╌╌╌╯
-               │             │
+                │             │
 ```
 
 
