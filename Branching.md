@@ -122,7 +122,8 @@ feature        develop
 
 
 ## Feature Branches
-<https://nvie.com/posts/a-successful-git-branching-model/#feature-branches
+See https://nvie.com/posts/a-successful-git-branching-model/#feature-branches
+
 Feature branches (AKA topic branches) should, in general, branch off of develop and be merged back into develop.
 
 ### Creating a Feature Branch
