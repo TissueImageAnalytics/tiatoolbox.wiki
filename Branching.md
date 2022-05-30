@@ -82,9 +82,45 @@ When the develop branch is ready to be released as a new version, it is merged i
 ## Supporting Branches
 Some supporting branches may also be used to allow parallel development. These are typically: hotfixes, feature branches, release preparation. These branches are removed when no longer needed.
 
->![feature
-branches
-develop ](Branching\media\image2.png){width="1.8645833333333333in" height="5.0in"}
+```
+feature        develop
+
+   │              │
+
+   │              │
+                ╭───╮
+   │            │   │
+                ╰───╯
+   │              │
+                  ▼
+   │            ╭─┴─╮
+ ╭───╮     ┌────┤   │
+ │   │◀────┘    ╰─┬─╯
+ ╰───╯            │
+   │              ▼
+   │            ╭───╮
+   │            │   │
+   │            ╰───╯
+   │              │
+   ▼              ▼
+ ╭─┴─╮          ╭─┴─╮
+ │   │          │   │
+ ╰─┬─╯          ╰─┬─╯
+   │              │
+   ▼              ▼
+ ╭───╮          ╭───╮
+ │   │────┐     │   │
+ ╰───╯    │     ╰───╯
+   │      │       │
+          │       ▼
+   │      │     ╭─┴─╮
+          └────▶│   │
+   │            ╰─┬─╯
+
+   │              │
+```
+
+
 ## Feature Branches
 <https://nvie.com/posts/a-successful-git-branching-model/#feature-branches
 Feature branches (AKA topic branches) should, in general, branch off of develop and be merged back into develop.
