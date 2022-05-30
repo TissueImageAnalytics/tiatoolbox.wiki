@@ -158,19 +158,46 @@ From Vincent\'s post:
 *The \--no-ff flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature. Compare:*
 
  
+```
+           feature        develop                          develop
 
->![feature
-develop
-branches
-feature
-git merge
-------no---ff
-develop
-feature
-O
-git merge
-(plain) ](Branching\media\image3.png){width="5.0in" height="4.427083333333333in"}
+              │              │                                │
 
+              │              │                                │
+                           ╭───╮                            ╭───╮
+              │            │   │                            │   │
+                           ╰───╯                            ╰───╯
+              │              │                                │
+        ┌──                  ▼                                ▼
+        │     │            ╭─┴─╮                            ╭─┴─╮
+        │   ╭───╮     ┌────┤   │                            │   │
+        │   │   │◀────┘    ╰─┬─╯                            ╰─┬─╯
+        │   ╰───╯            │                                │
+        │     │              ▼                                ▼
+        │     │            ╭───╮                            ╭───╮
+        │     │            │   │                            │   │
+        │     │            ╰───╯                            ╰───╯
+        │     │              │                                │
+        │     ▼              ▼                                ▼     ──┐
+feature─┤   ╭─┴─╮          ╭─┴─╮                            ╭─┴─╮     │
+        │   │   │          │   │                            │   │     │
+        │   ╰─┬─╯          ╰─┬─╯                            ╰─┬─╯     │
+        │     │              │                                │       │
+        │     ▼              ▼                                ▼       │
+        │   ╭───╮          ╭───╮                            ╭───╮     │
+        │   │   │────┐     │   │                            │   │     ├──feature
+        │   ╰───╯    │     ╰───╯                            ╰───╯     │
+        │     │      │       │                                │       │
+        │            │       ▼                                ▼       │
+        └──   │      │     ╭─┴─╮                            ╭─┴─╮     │
+                     └────▶│   │                            │   │     │
+              │            ╰─┬─╯                            ╰─┬─╯     │
+                                                                    ──┘
+              │              │                                │
+
+             git merge --no-ff                            git merge
+                                                           (plain)
+```
  
 
 *In the latter case, it is impossible to see from the Git history which of the commit objects together have implemented a feature---you would have to manually read all the log messages. Reverting a whole feature (i.e. a group of commits), is a true headache in the latter situation, whereas it is easily done if the \--no-ff flag was used.*
