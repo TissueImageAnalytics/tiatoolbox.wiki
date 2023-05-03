@@ -1,5 +1,5 @@
 
-We use the Google format for docstrings. These are used to generate the documentation via Sphinx and Autodoc, see [Documentation](onenote:#Documentation&section-id={0f5698ce-9ff5-4928-8e09-7004afcbbc87}&page-id={0b823ec6-59de-4826-8109-252f72c29dd5}&end) ([Web view](https://livewarwickac.sharepoint.com/sites/TIAlab/_layouts/15/Doc.aspx?sourcedoc=%7b1a829baa-2b3e-436a-be6f-b7ea2854cb15%7d&action=edit&wd=target%28Contributing.one%7C0f5698ce-9ff5-4928-8e09-7004afcbbc87%2FDocumentation%7C0b823ec6-59de-4826-8109-252f72c29dd5%2F%29&wdorigin=703&wdpreservelink=1)). Please take the time to write thorough and helpful docstrings.
+We use the Google format for docstrings. These are used to generate the documentation via Sphinx and Autodoc, see [Documentation](https://github.com/TissueImageAnalytics/tiatoolbox/wiki/Documentation). Please take the time to write thorough and helpful docstrings.
 
 A pull request may be rejected if the docstrings are missing or not complete.
 
