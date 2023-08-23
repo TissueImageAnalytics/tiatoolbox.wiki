@@ -8,23 +8,31 @@ We are using [PyTest](https://docs.pytest.org/en/latest/) for unit testing. It i
 Just cd into the project and run:
 
 ```bash
-pytest
+make test
 
 ```
 
 Simple!
 
-For more information see <https://docs.pytest.org/en/latest/>.
+For more information, see <https://docs.pytest.org/en/latest/>.
+By default, tests will run in parallel, with the number of workers equal to the number of CPUs available. If you want to run tests in serial mode, use the following command in the terminal:
+
+```bash
+pytest
+
+```
+For more information on parallel execution, check [pytest-xdist](https://pytest-xdist.readthedocs.io/en/stable/).
 
 
 ## Creating Tests
 
 PyTest can automatically discover tests by the names given to functions and Classes. It is set up to detect any function which has a name starting with `test_` and any class which has a name starting with `Test`.
 
-Inside the test function [use assert statements](https://docs.pytest.org/en/latest/assert.html) to check for conditions which should be True for the test to pass.
+Inside the test function [use assert statements](https://docs.pytest.org/en/latest/assert.html) to check for conditions that should be True for the test to pass.
 
 For examples see <https://docs.pytest.org/en/latest/example/index.html>.
 
+When creating a test, ensure that it can run in parallel mode. For instance, avoid modifying files that other tests may use. Use temporary directory fixtures to guarantee that a file will not be edited by another test. Also, use thread-safe functions and methods.
 
 ## When to Use a Function vs a Class
 
